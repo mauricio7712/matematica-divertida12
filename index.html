@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática Divertida para Crianças!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>🎮 Matemática Divertida! 🌟</h1>
+    </header>
+
+    <main id="game-selection">
+        <p>Escolha um jogo e vamos aprender juntos!</p>
+        <div class="game-buttons">
+            <button onclick="loadGame('counting')">
+                <span class="emoji">🍎</span> Contando Objetos
+            </button>
+            <button onclick="loadGame('addition')">
+                <span class="emoji">➕</span> Soma das Frutas
+            </button>
+            <button onclick="loadGame('sequence')">
+                <span class="emoji">❓</span> Qual o Número?
+            </button>
+            <button onclick="loadGame('comparison')">
+                <span class="emoji">📏</span> Comparando Tamanhos
+            </button>
+        </div>
+    </main>
+
+    <div id="game-area" class="hidden">
+        <button id="back-to-menu" onclick="showMenu()">↩️ Voltar ao Menu</button>
+        <h2></h2> <div id="game-content">
+            </div>
+        <div id="game-feedback" class="feedback"></div>
+        <button id="next-question" class="hidden" onclick="nextQuestion()">Próxima Pergunta ▶️</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
